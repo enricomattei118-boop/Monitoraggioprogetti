@@ -3,8 +3,8 @@
   "trovato": true,
   "info_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9500",
   "nome_progetto": "Aggiornamento Progetto Bioraffineria Livorno",
-  "dettagli_procedura": "Codice istanza online ASVASV100000063\nCodice procedura (ID_VIP/ID_MATTM) 14753\nOggetto: Aggiornamento Progetto Bioraffineria Livorno\nData presentazione istanza: 16/03/2026\nData avvio consultazione pubblica: 17/04/2026\nTermine presentazione Osservazioni del Pubblico: 17/05/2026\nData ripubblicazione sul sito dell'autorità competente: 28/07/2026\nTermine presentazione Osservazioni del Pubblico su ripubblicazione : 12/08/2026\nData Determinazione direttoriale: 27/11/2026\nN. Determinazione direttoriale: MASE_VA_DEC_2026-0000754\nEsito Determinazione direttoriale: Escluso dalla VIA con prescrizioni/raccomandazioni\nResponsabile del procedimento: Orsola Renata Reillo - tel. 0657225071 - 0657225070 - va-5@mase.gov.it\nStato procedura: In predisposizione provvedimento",
-  "hash_dettagli": "47bf9e14a14f982e17732742c282204361a51c995b033d46f8b08398e8892a14",
+  "dettagli_procedura": "Codice istanza online ASVASV100000063\nCodice procedura (ID_VIP/ID_MATTM) 14753\nOggetto: Aggiornamento Progetto Bioraffineria Livorno\nData presentazione istanza: 16/03/2026\nData avvio consultazione pubblica: 17/04/2026\nTermine presentazione Osservazioni del Pubblico: 17/05/2026\nData ripubblicazione sul sito dell'autorità competente: 28/07/2026\nTermine presentazione Osservazioni del Pubblico su ripubblicazione : 12/08/2026\nData Determinazione direttoriale: 27/11/2026\nN. Determinazione direttoriale: MASE_VA_DEC_2026-0000754\nEsito Determinazione direttoriale: Escluso dalla VIA con prescrizioni/raccomandazioni\nData Prot. notifica: 30/11/2026\nN. Prot. notifica: MASE_2026-0248695\nResponsabile del procedimento: Orsola Renata Reillo - tel. 0657225071 - 0657225070 - va-5@mase.gov.it\nStato procedura: Conclusa",
+  "hash_dettagli": "2d7eba578b8a99396f1569fc7d76f2328c1329f5f1d07c577fafc101c4d9a3d8",
   "documentazione": {
     "sezioni_disponibili": [
       "Elenchi Elaborati",
@@ -12,7 +12,8 @@
       "Relazione di incidenza",
       "Piano di utilizzo dei materiali di scavo",
       "Documentazione Integrativa",
-      "Pareri/Osservazioni Enti"
+      "Pareri/Osservazioni Enti",
+      "Determinazione direttoriale di assoggettabilità alla VIA"
     ],
     "documenti_di_interesse": [
       {
@@ -99,12 +100,28 @@
     ],
     "elenco_completo_prima_pagina": [
       {
+        "titolo": "Decreto Direttoriale - Aggiornamento Progetto Bioraffineria Livorno",
+        "nome_file": "MASE_VA_DEC_2026-0000754.pdf",
+        "sezione": "Determinazione direttoriale di assoggettabilità alla VIA",
+        "codice_elaborato": "MASE-VA-DEC-2026-0000754",
+        "data": "30/11/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1454433"
+      },
+      {
         "titolo": "Integrazioni del 01/07/2026 - Aggiornamento progetto INTEGRAZIONI VOLONTARIE ALL'ISTANZA DI VERIFICA DI ASSOGGETTABILITÀ A VIA",
         "nome_file": "SPA_BioRaLi_int_volontarie.pdf",
         "sezione": "Documentazione Integrativa",
         "codice_elaborato": "SPA-BioRaLi-int.volontarie",
         "data": "28/07/2026",
         "download_url": "https://va.mite.gov.it/File/Documento/1414750"
+      },
+      {
+        "titolo": "Allegato al Decreto Direttoriale - Parere CTVA del 05/10/2026",
+        "nome_file": "par_1_1106_ID_VIP_14753_def_PROT-mod.pdf",
+        "sezione": "Determinazione direttoriale di assoggettabilità alla VIA",
+        "codice_elaborato": "PRR 1106",
+        "data": "30/11/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1454435"
       },
       {
         "titolo": "Integrazioni del 01/07/2026 - Screening VincA",
@@ -161,22 +178,6 @@
         "codice_elaborato": "6c0f7609-9f09-48b0-a4a5-25c0fe333f31",
         "data": "17/04/2026",
         "download_url": "https://va.mite.gov.it/File/Documento/1383214"
-      },
-      {
-        "titolo": "Studio Preliminare Ambientale - Modello di dispersione degli inquinanti atmosferici",
-        "nome_file": "SPA_BioRaLi_App.A.pdf",
-        "sezione": "Studio Preliminare Ambientale",
-        "codice_elaborato": "720e0f71-ddb4-4b98-8c54-f068df2848ed",
-        "data": "17/04/2026",
-        "download_url": "https://va.mite.gov.it/File/Documento/1383215"
-      },
-      {
-        "titolo": "Modifica Progetto Biorefineria - Introduzione di una seconda unità AGTU",
-        "nome_file": "SPA_BioRaLi_App.C.pdf",
-        "sezione": "Relazione di incidenza",
-        "codice_elaborato": "bc6763a2-4aa3-4cca-9715-79b5f874fbdb",
-        "data": "17/04/2026",
-        "download_url": "https://va.mite.gov.it/File/Documento/1383211"
       }
     ]
   }
