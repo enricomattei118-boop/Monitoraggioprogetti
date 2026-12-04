@@ -34,6 +34,15 @@
         "sezione_menu": "Pareri/Osservazioni Enti"
       },
       {
+        "titolo": "Richiesta integrazioni dell'Istituto Superiore di Sanità del 03/12/2026",
+        "nome_file": "MASE_2026-0252193.pdf",
+        "sezione": "Richiesta integrazioni della documentazione",
+        "codice_elaborato": "MASE-2026-0252193",
+        "data": "04/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1456359",
+        "sezione_menu": "Richiesta integrazioni della documentazione"
+      },
+      {
         "titolo": "Richiesta Integrazioni della Regione Lombardia e allegato 1 del 11/11/2026",
         "nome_file": "MASE_2026-0234615.pdf",
         "sezione": "Richiesta integrazioni della documentazione",
@@ -261,12 +270,12 @@
         "download_url": "https://va.mite.gov.it/File/Documento/1328027"
       },
       {
-        "titolo": "Richiesta Integrazioni della Regione Lombardia e allegato 1 del 11/11/2026",
-        "nome_file": "MASE_2026-0234615.pdf",
+        "titolo": "Richiesta integrazioni dell'Istituto Superiore di Sanità del 03/12/2026",
+        "nome_file": "MASE_2026-0252193.pdf",
         "sezione": "Richiesta integrazioni della documentazione",
-        "codice_elaborato": "MASE-2026-0234615",
-        "data": "12/11/2026",
-        "download_url": "https://va.mite.gov.it/File/Documento/1445063"
+        "codice_elaborato": "MASE-2026-0252193",
+        "data": "04/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1456359"
       }
     ]
   }
