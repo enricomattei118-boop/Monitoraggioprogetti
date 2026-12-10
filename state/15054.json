@@ -15,9 +15,20 @@
       "Progetto di monitoraggio ambientale",
       "Sintesi non Tecnica",
       "Relazione paesaggistica",
-      "Piano di utilizzo dei materiali di scavo"
+      "Piano di utilizzo dei materiali di scavo",
+      "Richiesta integrazioni della documentazione"
     ],
-    "documenti_di_interesse": [],
+    "documenti_di_interesse": [
+      {
+        "titolo": "Richiesta Integrazioni MiC del 03/12/2026",
+        "nome_file": "MASE_2026-0251980.pdf",
+        "sezione": "Richiesta integrazioni della documentazione",
+        "codice_elaborato": "MASE-2026-0251980",
+        "data": "10/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1457338",
+        "sezione_menu": "Richiesta integrazioni della documentazione"
+      }
+    ],
     "elenco_completo_prima_pagina": [
       {
         "titolo": "Avviso al pubblico del 12/11/2026",
