@@ -26,6 +26,7 @@
       "Osservazioni del Pubblico inviate oltre i termini (I)",
       "Pareri/Osservazioni Enti (I)",
       "Osservazioni del Pubblico (II)",
+      "Osservazioni del Pubblico inviate oltre i termini (II)",
       "Pareri/Osservazioni Enti (II)"
     ],
     "documenti_di_interesse": [
@@ -775,6 +776,15 @@
         "data": "16/04/2026",
         "download_url": "https://va.mite.gov.it/File/Documento/1383125",
         "sezione_menu": "Osservazioni del Pubblico (II)"
+      },
+      {
+        "titolo": "Osservazioni dell'Associazione \"Coordinamento Gallura per la Difesa della Sardegna\", in data 03/12/2026",
+        "nome_file": "MASE-2026-0251802.pdf",
+        "sezione": "Osservazioni del Pubblico inviate oltre i termini (II)",
+        "codice_elaborato": "MASE-2026-0251802",
+        "data": "11/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1462426",
+        "sezione_menu": "Osservazioni del Pubblico inviate oltre i termini (II)"
       },
       {
         "titolo": "Osservazioni della Regione Autonoma della Sardegna - Direzione Generale Agenzia Regionale del Distretto Idrografico della Sardegna , in data 17/07/2026",
