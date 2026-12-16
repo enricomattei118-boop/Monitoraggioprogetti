@@ -24,7 +24,8 @@
       "Pareri/Osservazioni Enti (I)",
       "Controdeduzioni (I)",
       "Pareri/Osservazioni Enti (II)",
-      "Pareri/Osservazioni Enti (III)"
+      "Pareri/Osservazioni Enti (III)",
+      "Pareri/Osservazioni Enti (IV)"
     ],
     "documenti_di_interesse": [
       {
@@ -170,6 +171,15 @@
         "data": "17/11/2026",
         "download_url": "https://va.mite.gov.it/File/Documento/1448388",
         "sezione_menu": "Pareri/Osservazioni Enti (III)"
+      },
+      {
+        "titolo": "Osservazioni dell'Istituto Superiore di Sanità, in data 03/12/2026",
+        "nome_file": "MASE-2026-0252576.pdf",
+        "sezione": "Pareri/Osservazioni Enti (IV)",
+        "codice_elaborato": "MASE-2026-0252576",
+        "data": "16/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1463587",
+        "sezione_menu": "Pareri/Osservazioni Enti (IV)"
       }
     ],
     "elenco_completo_prima_pagina": [
