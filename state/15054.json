@@ -16,9 +16,37 @@
       "Sintesi non Tecnica",
       "Relazione paesaggistica",
       "Piano di utilizzo dei materiali di scavo",
+      "Osservazioni del Pubblico",
       "Richiesta integrazioni della documentazione"
     ],
     "documenti_di_interesse": [
+      {
+        "titolo": "Osservazioni del Signor Fabiano Di Bello in data 15/12/2026",
+        "nome_file": "MASE-2026-0260714.pdf",
+        "sezione": "Osservazioni del Pubblico",
+        "codice_elaborato": "MASE-2026-0260714",
+        "data": "21/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1464215",
+        "sezione_menu": "Osservazioni del Pubblico"
+      },
+      {
+        "titolo": "Osservazioni del Signor Fabiano Di Bello in data 18/12/2026",
+        "nome_file": "MASE-2026-0263940.pdf",
+        "sezione": "Osservazioni del Pubblico",
+        "codice_elaborato": "MASE-2026-0263940",
+        "data": "21/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1464204",
+        "sezione_menu": "Osservazioni del Pubblico"
+      },
+      {
+        "titolo": "Osservazioni del Signor Fabiano di Bello in data 17/12/2026",
+        "nome_file": "MASE-2026-0262628.pdf",
+        "sezione": "Osservazioni del Pubblico",
+        "codice_elaborato": "MASE-2026-0262628.",
+        "data": "21/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1464193",
+        "sezione_menu": "Osservazioni del Pubblico"
+      },
       {
         "titolo": "Richiesta Integrazioni MiC del 03/12/2026",
         "nome_file": "MASE_2026-0251980.pdf",
