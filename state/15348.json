@@ -1,0 +1,116 @@
+{
+  "id_vip": "15348",
+  "trovato": true,
+  "info_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/12232",
+  "nome_progetto": "Messa in produzione del Pozzo Pergola 1, realizzazione dell'Area Innesto 3 e posa delle condotte interrate di collegamento",
+  "dettagli_procedura": "Codice istanza online VIAVIA1000000173\nCodice procedura (ID_VIP/ID_MATTM) 15348\nOggetto: Messa in produzione del Pozzo Pergola 1, realizzazione dell'Area Innesto 3 e posa delle condotte interrate di collegamento\nData presentazione istanza: 10/11/2026\nData avvio consultazione pubblica: 30/11/2026\nTermine presentazione Osservazioni del Pubblico: 29/01/2027\nResponsabile del procedimento: Maria Ciuffreda - tel. 0657225071 - 0657225070 - va-5@mase.gov.it\nStato procedura: Istruttoria tecnica CTVIA",
+  "hash_dettagli": "05d1fc011cc83ac73faf387eda072cd034e4b6b3529992f40f84cda74868b861",
+  "documentazione": {
+    "sezioni_disponibili": [
+      "Avviso al Pubblico",
+      "Elenchi Elaborati",
+      "Elaborati di Progetto",
+      "Documentazione generale",
+      "Relazione di incidenza",
+      "Progetto di monitoraggio ambientale",
+      "Sintesi non Tecnica",
+      "Relazione paesaggistica",
+      "Valutazione di Impatto Sanitario",
+      "Piano di utilizzo dei materiali di scavo",
+      "Richiesta integrazioni della documentazione"
+    ],
+    "documenti_di_interesse": [
+      {
+        "titolo": "Richiesta integrazioni del MIC",
+        "nome_file": "MASE_2026-0259540.pdf",
+        "sezione": "Richiesta integrazioni della documentazione",
+        "codice_elaborato": "MASE-2026-0259540",
+        "data": "15/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1462971",
+        "sezione_menu": "Richiesta integrazioni della documentazione"
+      }
+    ],
+    "elenco_completo_prima_pagina": [
+      {
+        "titolo": "Avviso al pubblico del 30/11/2026",
+        "nome_file": "Modulo_Avviso_Pubblico_VIA.pdf",
+        "sezione": "Avviso al Pubblico",
+        "codice_elaborato": "MASE-2026-0248432",
+        "data": "30/11/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1454529"
+      },
+      {
+        "titolo": "Analisi di rischio - Progetto Via Pergola Comune di Marsico Nuovo",
+        "nome_file": "078521BGLB00018_CDFE00_50_signed.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "c3439233-96f5-487a-9925-f32fe37f9337",
+        "data": "30/11/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1454549"
+      },
+      {
+        "titolo": "RELAZIONE GEOLOGICA",
+        "nome_file": "078521BGLB00029_CDFE02.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "b44bc92a-8b8c-4df6-ab11-5ad3b4887b81",
+        "data": "30/11/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1454550"
+      },
+      {
+        "titolo": "STUDIO IDROLOGICO-IDRAULICO - FIUME AGRI",
+        "nome_file": "078521BLRVQ2006_CDFE01_55.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "ece11969-0ca0-4c35-963d-c02879c95a0b",
+        "data": "30/11/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1454551"
+      },
+      {
+        "titolo": "RELAZIONE GEOLOGICA - AREA INNESTO 3",
+        "nome_file": "078534BGLB00001_CDFE02.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "df9a3fde-9c3f-4eac-8edb-de7bf2f80265",
+        "data": "30/11/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1454552"
+      },
+      {
+        "titolo": "OPERA LINEARE - A RETE",
+        "nome_file": "1_MOPR.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "f82349df-fa8e-4aea-99b7-697f1658bb48",
+        "data": "30/11/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1454553"
+      },
+      {
+        "titolo": "Sito Viab_02 - Viabilità Antica_02",
+        "nome_file": "2_MOSI_linee.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "3c5f9154-9da4-457f-8878-61f9c5bdc8e9",
+        "data": "30/11/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1454554"
+      },
+      {
+        "titolo": "Sito Sito 01 - Civita di Paterno (SABAP-BAS_2026_00112-DLC_000001_Sito 01)",
+        "nome_file": "2_MOSI_point.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "11f4ff01-5af0-40b9-9baf-08175469e3c0",
+        "data": "30/11/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1454555"
+      },
+      {
+        "titolo": "Sito Anomalia 1 (SABAP-BAS_2026_00112-DLC_000001_Anomalia 1)",
+        "nome_file": "2_MOSI_polygon.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "b45f0e4a-ccf9-490d-a02b-b631d795b92c",
+        "data": "30/11/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1454556"
+      },
+      {
+        "titolo": "Ricognizione 6730b112207341febb53ce72adfc4e31 Unità di ricognizione UT 1 - Data 2023/06/23",
+        "nome_file": "3_Ricognizioni.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "79a85519-1ada-41b6-9e1a-ce4ece8be4e6",
+        "data": "30/11/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1454557"
+      }
+    ]
+  }
+}

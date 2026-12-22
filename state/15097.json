@@ -3,7 +3,100 @@
   "trovato": true,
   "info_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/12133",
   "nome_progetto": "Posa condotta \"Azalea B prod - Regina\" per il trasporto di idrocarburi",
-  "dettagli_procedura": "Codice istanza online VIAVIA100000164\nCodice procedura (ID_VIP/ID_MATTM) 15097\nOggetto: Posa condotta \"Azalea B prod - Regina\" per il trasporto di idrocarburi\nData presentazione istanza: 17/07/2026\nResponsabile del procedimento: Maria Ciuffreda - tel. 0657225071 - 0657225070 - va-5@mase.gov.it\nStato procedura: Verifica amministrativa",
-  "hash_dettagli": "b4fc8bc6ee9a2bea17a928108c6c9e01d44aa2269c8aa69922c96598f04a2d13",
-  "errore": "Errore durante scraping: Link 'Documentazione' non trovato: probabilmente la procedura e' ancora in fase iniziale (es. 'Verifica amministrativa') e la documentazione non e' stata ancora pubblicata sul sito."
+  "dettagli_procedura": "Codice istanza online VIAVIA100000164\nCodice procedura (ID_VIP/ID_MATTM) 15097\nOggetto: Posa condotta \"Azalea B prod - Regina\" per il trasporto di idrocarburi\nData presentazione istanza: 17/07/2026\nData richiesta perfezionamento della documentazione: 06/10/2026\nData ricezione atti di perfezionamento della documentazione: 09/10/2026\nData avvio consultazione pubblica: 22/10/2026\nTermine presentazione Osservazioni del Pubblico: 21/12/2026\nResponsabile del procedimento: Maria Ciuffreda - tel. 0657225071 - 0657225070 - va-5@mase.gov.it\nStato procedura: Istruttoria tecnica CTVIA",
+  "hash_dettagli": "5ce296790e90e112d1cf6ae47022d9beb2e571608fc84809d70db7665c509ddb",
+  "documentazione": {
+    "sezioni_disponibili": [
+      "Avviso al Pubblico",
+      "Elenchi Elaborati",
+      "Elaborati di Progetto",
+      "Documentazione generale",
+      "Progetto di monitoraggio ambientale",
+      "Sintesi non Tecnica",
+      "Relazione paesaggistica"
+    ],
+    "documenti_di_interesse": [],
+    "elenco_completo_prima_pagina": [
+      {
+        "titolo": "Avviso al pubblico del 22/10/2026",
+        "nome_file": "Modulo_Avviso_Pubblico_VIA_Rich_PerfezAtti_4060_091026.pdf",
+        "sezione": "Avviso al Pubblico",
+        "codice_elaborato": "MASE-2026-0220012",
+        "data": "22/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1440606"
+      },
+      {
+        "titolo": "Studio di Impatto Ambientale - Vol 1-Cap 1-2-3 - Inquadramento del Progetto e descrizione del Quadro Normativo e Vincolistico",
+        "nome_file": "SIAAZALEA-REGINA_doc.SICS_290_1_4_defWSP.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "0c84c1b5-c351-47f8-9840-ead886b17a66",
+        "data": "22/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1440600"
+      },
+      {
+        "titolo": "Studio di Impatto Ambientale - Volume 2 - Capitolo 4 - Quadro Progettuale",
+        "nome_file": "SIAAZALEA-REGINA_doc.SICS_290-2_4_defWSP.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "d922cf0c-b02e-41da-8afc-449419364791",
+        "data": "22/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1440601"
+      },
+      {
+        "titolo": "Studio di Impatto Ambientale - Metodi e Descrizione dello Scenario di Base - Vol 3 Capitoli 5-6",
+        "nome_file": "SIAAZALEA-REGINA_doc.SICS_290-3_4_defWSP.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "9cc4fcdc-9e22-42aa-bed3-cf846a69f70a",
+        "data": "22/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1440602"
+      },
+      {
+        "titolo": "Studio di Impatto Ambientale - Volume 4 - Capitoli dal 7 al 16",
+        "nome_file": "SIAAZALEA-REGINA_doc.SICS_290-4_4_defWSP.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "b752afa4-b355-4d95-b70b-2ce75c3fbe70",
+        "data": "22/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1440603"
+      },
+      {
+        "titolo": "Elenco Elaborati della documentazione tecnica",
+        "nome_file": "ElencoElaborati_20260717_201131.pdf",
+        "sezione": "Elenchi Elaborati",
+        "codice_elaborato": "1060f541-2bac-4974-bdcb-940c0149191e",
+        "data": "22/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1440605"
+      },
+      {
+        "titolo": "Relazione Descrittiva",
+        "nome_file": "040000BGLA10000_RelazioneDescrittivaRubicone-Fano.pdf",
+        "sezione": "Elaborati di Progetto",
+        "codice_elaborato": "6079e35c-d7f4-4d93-9a7c-37957410753f",
+        "data": "22/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1440604"
+      },
+      {
+        "titolo": "Piano di Monitoraggio Ambientale",
+        "nome_file": "SICS_290_REL_01_PianoMonitoraggioAmbientale.pdf",
+        "sezione": "Progetto di monitoraggio ambientale",
+        "codice_elaborato": "814c3096-5bd5-4695-9059-f5c2f8756563",
+        "data": "22/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1440598"
+      },
+      {
+        "titolo": "Studio di Impatto Ambientale - Addendum al SIA - Sintesi Non Tecnica",
+        "nome_file": "SICS_290_REL_02_Sintesinontecnica.pdf",
+        "sezione": "Sintesi non Tecnica",
+        "codice_elaborato": "eb4e766e-ffd5-44f4-8498-ee3964709852",
+        "data": "22/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1440599"
+      },
+      {
+        "titolo": "Nota Tecnica sull'Impatto Paesaggistico",
+        "nome_file": "SIAAZALEA-REGINA_notatecnicapaesistica.pdf",
+        "sezione": "Relazione paesaggistica",
+        "codice_elaborato": "74d56d62-6239-4392-ab3f-f1be1e2ee4b7",
+        "data": "22/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1440597"
+      }
+    ]
+  }
 }

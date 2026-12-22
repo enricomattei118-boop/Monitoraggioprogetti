@@ -1,0 +1,40 @@
+{
+  "id_vip": "15396",
+  "trovato": true,
+  "info_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/526",
+  "nome_progetto": "Concessione di coltivazione d.3G.C.-A.G. derivante dai permessi di ricerca G.R13.AG e G.R14.AG: perforazione e completamento di sei pozzi nei campi ARGO e CASSIOPEA (Argo 2 e Cassiopea 1-5) e perforazione di due pozzi esplorativi (Centauro 1 e Gemini 1)",
+  "dettagli_procedura": "Codice procedura (ID_VIP/ID_MATTM) 15396\nOggetto: Progetto di coltivazione di gas metano \"Offshore Ibleo\" - Campi Argo e Cassiopea. Istanza di proroga del Decreto VIA/AIA n. 149 del 27.05.2014, prorogato con Decreto n. 364 del 27/12/2019 e con Decreto n. 237 del 12/05/2023\nData presentazione istanza: 26/11/2026\nResponsabile del procedimento: Maria Ciuffreda - tel. 0657225071 - 0657225070 - va-5@mase.gov.it\nStato procedura: Verifica amministrativa",
+  "hash_dettagli": "50fe1deb5872dd4feec194f303c27684d83050a2386c4a29c8cd05390f8fee1e",
+  "documentazione": {
+    "sezioni_disponibili": [
+      "Documentazione tecnica"
+    ],
+    "documenti_di_interesse": [],
+    "elenco_completo_prima_pagina": [
+      {
+        "titolo": "Tavola di progetto",
+        "nome_file": "Tavola_1_-_Tavola_di_progetto_signed.pdf",
+        "sezione": "Documentazione tecnica",
+        "codice_elaborato": "Tavola 1",
+        "data": "04/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1456382"
+      },
+      {
+        "titolo": "Tavola di progetto area offshore",
+        "nome_file": "Tavola_1A_-_Tavola_di_progetto_area_offshore_signed.pdf",
+        "sezione": "Documentazione tecnica",
+        "codice_elaborato": "Tavola 1A",
+        "data": "04/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1456384"
+      },
+      {
+        "titolo": "Tavola di progetto area onshore",
+        "nome_file": "Tavola_1B_-_Tavola_di_progetto_area_onshore_signed.pdf",
+        "sezione": "Documentazione tecnica",
+        "codice_elaborato": "Tavola 1B",
+        "data": "04/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1456385"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id_vip": "14709",
+  "trovato": true,
+  "info_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/292",
+  "nome_progetto": "Progetto di adeguamento delle strutture della raffineria di Taranto per lo stoccaggio e la movimentazione del greggio proveniente dal giacimento denominato \"Tempa Rossa\"",
+  "dettagli_procedura": "Codice procedura (ID_VIP/ID_MATTM) 14709\nOggetto: Raffineria di Taranto -Progetto di adeguamento delle strutture della Raffineria di Taranto per lo stoccaggio e movimentazione del greggio proveniente dal giacimento denominato TEMPA ROSSA. - Condizioni del MiC 1C.1, 1C.2, 1C.3 - Prescrizioni: 1.C1, 1.C2, 1.C3\nData presentazione istanza: 16/02/2026\nResponsabile del procedimento: Orsola Renata Reillo - tel. 0657225071 - 0657225070 - va-5@mase.gov.it\nStato procedura: In predisposizione provvedimento",
+  "hash_dettagli": "4dc7096c3f3027967a0c7fcf13dbe6b540d64ee690fb8c585c9599de821637ef",
+  "documentazione": {
+    "sezioni_disponibili": [
+      "Documentazione di ottemperanza"
+    ],
+    "documenti_di_interesse": [
+      {
+        "titolo": "Ottemperanza alle condizioni ambientali di cui all'articolo 1 lettera C punti 1-2-3 del Decreto VIA/AIA n.573 del 27 OTT 2011 ss.mm.ii.",
+        "nome_file": "00_RT_Ott_cond_amb_art_1_lett_C_punti_1-2-3_VIA_AIA_573_2011.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "00-RT Ott. cond. amb. art. 1 lett. C punti 1-2-3 VIA-AIA 573-2011",
+        "data": "06/03/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1370633",
+        "sezione_menu": "Documentazione di ottemperanza"
+      },
+      {
+        "titolo": "Tavola 1. Aree oggetto di sorveglianza archeologica",
+        "nome_file": "02_ALLEGATO_2.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "02-ALLEGATO 2",
+        "data": "06/03/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1370636",
+        "sezione_menu": "Documentazione di ottemperanza"
+      },
+      {
+        "titolo": "Tavola 2. Area antincendio (Zona 4) - Planimetria delle indagini archeologiche eseguite",
+        "nome_file": "03_ALLEGATO_3.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "03-ALLEGATO 3",
+        "data": "06/03/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1370637",
+        "sezione_menu": "Documentazione di ottemperanza"
+      }
+    ],
+    "elenco_completo_prima_pagina": [
+      {
+        "titolo": "Ottemperanza alle condizioni ambientali di cui all'articolo 1 lettera C punti 1-2-3 del Decreto VIA/AIA n.573 del 27 OTT 2011 ss.mm.ii.",
+        "nome_file": "00_RT_Ott_cond_amb_art_1_lett_C_punti_1-2-3_VIA_AIA_573_2011.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "00-RT Ott. cond. amb. art. 1 lett. C punti 1-2-3 VIA-AIA 573-2011",
+        "data": "06/03/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1370633"
+      },
+      {
+        "titolo": "Tavola 1. Aree oggetto di sorveglianza archeologica",
+        "nome_file": "02_ALLEGATO_2.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "02-ALLEGATO 2",
+        "data": "06/03/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1370636"
+      },
+      {
+        "titolo": "Tavola 2. Area antincendio (Zona 4) - Planimetria delle indagini archeologiche eseguite",
+        "nome_file": "03_ALLEGATO_3.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "03-ALLEGATO 3",
+        "data": "06/03/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1370637"
+      }
+    ]
+  }
+}

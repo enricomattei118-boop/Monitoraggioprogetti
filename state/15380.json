@@ -1,0 +1,61 @@
+{
+  "id_vip": "15380",
+  "trovato": true,
+  "info_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/380",
+  "nome_progetto": "Concessione coltivazione idrocarburi d38A.C-AG derivante dal permesso di ricerca A.R90.AG Progetto Fauzia",
+  "dettagli_procedura": "Codice procedura (ID_VIP/ID_MATTM) 15380\nOggetto: Concessione di coltivazione idrocarburi d38 AC-AG derivante dal permesso di ricerca AR 90 AG - Progetto FAUZIA - Condizione ambientale A2\nData presentazione istanza: 23/11/2026\nResponsabile del procedimento: Maria Ciuffreda - tel. 0657225071 - 0657225070 - va-5@mase.gov.it\nStato procedura: Verifica amministrativa",
+  "hash_dettagli": "e6545c7152ec05e45237d86814370927d3583cdd7b45ec11a0f4c3c38d3b8a83",
+  "documentazione": {
+    "sezioni_disponibili": [
+      "Elenchi Elaborati",
+      "Documentazione di ottemperanza",
+      "Documentazione integrativa volontaria"
+    ],
+    "documenti_di_interesse": [
+      {
+        "titolo": "REPORT SEMESTRALE 1°SEMESTRE 2024",
+        "nome_file": "PCD4_A2_RO.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "b755bb03-a61a-42b8-b27d-e1070882eca4",
+        "data": "26/11/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1454073",
+        "sezione_menu": "Documentazione di ottemperanza"
+      },
+      {
+        "titolo": "Integrazioni del 02/12/2026 -",
+        "nome_file": "Report_semestrale_Fauzia_ISemestre2024_signed.pdf",
+        "sezione": "Documentazione integrativa volontaria",
+        "codice_elaborato": "Report-semestrale-Fauzia-ISemestre2024-signed",
+        "data": "10/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1457337",
+        "sezione_menu": "Documentazione integrativa volontaria"
+      }
+    ],
+    "elenco_completo_prima_pagina": [
+      {
+        "titolo": "Elenco Elaborati della documentazione tecnica",
+        "nome_file": "ElencoElaborati_20261123_213716.pdf",
+        "sezione": "Elenchi Elaborati",
+        "codice_elaborato": "2b5b6e9f-6c2f-4507-b490-9f69772c0c79",
+        "data": "26/11/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1454074"
+      },
+      {
+        "titolo": "Integrazioni del 02/12/2026 -",
+        "nome_file": "Report_semestrale_Fauzia_ISemestre2024_signed.pdf",
+        "sezione": "Documentazione integrativa volontaria",
+        "codice_elaborato": "Report-semestrale-Fauzia-ISemestre2024-signed",
+        "data": "10/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1457337"
+      },
+      {
+        "titolo": "REPORT SEMESTRALE 1°SEMESTRE 2024",
+        "nome_file": "PCD4_A2_RO.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "b755bb03-a61a-42b8-b27d-e1070882eca4",
+        "data": "26/11/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1454073"
+      }
+    ]
+  }
+}

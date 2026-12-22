@@ -1,0 +1,225 @@
+{
+  "id_vip": "15247",
+  "trovato": true,
+  "info_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/9500",
+  "nome_progetto": "Aggiornamento Progetto Bioraffineria Livorno",
+  "dettagli_procedura": "Codice istanza online WEB-VOA - VOAVO00000299\nCodice procedura (ID_VIP/ID_MATTM) 15247\nOggetto: Bioraffineria Livorno: realizzazione, all'interno dell'area di pertinenza della Raffineria di Livorno, di una sezione di bioraffineria destinata alla produzione biocarburanti - Prescrizioni: 1, 2, 7, 12, 1-MiC, 2-MiC, e 4, 5, 6, 7, 8 del DGR n. 547 del 06/05/2024\nData presentazione istanza: 23/09/2026\nResponsabile del procedimento: Maria Ciuffreda - tel. 0657225071 - 0657225070 - va-5@mase.gov.it\nStato procedura: In attesa parere altra Amministrazione",
+  "hash_dettagli": "1ff8b3c7b0e6f1aa25348a1890648bded650be96f8fe65d31ae1cc31f8170332",
+  "documentazione": {
+    "sezioni_disponibili": [
+      "Elenchi Elaborati",
+      "Documentazione di ottemperanza",
+      "Pareri Enti"
+    ],
+    "documenti_di_interesse": [
+      {
+        "titolo": "Rendiconto al 30/06/2026 relativo al monitoraggio sull'andamento del quantitativo di rifiuti prodotti in fase di cantiere ed il loro effettivo recupero",
+        "nome_file": "Allegato1_BioRaLi-Relazione_monitoraggio_Rifiuti_CO.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "0796c4fa-1182-4978-94f1-10c8f64e2eab",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437336",
+        "sezione_menu": "Documentazione di ottemperanza"
+      },
+      {
+        "titolo": "MONITORAGGIO DEL CLIMA ACUSTICO IN CORSO D'OPERA - FASE CANTIERE",
+        "nome_file": "Allegato2_BioRaLi-Relazione_monitoraggio_Rumore_CO_signed.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "8945ada7-091f-495f-a772-0dd88e44da3f",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437337",
+        "sezione_menu": "Documentazione di ottemperanza"
+      },
+      {
+        "titolo": "MONITORAGGIO ACQUE SUPERFICIALI IN CORSO D'OPERA - FASE CANTIERE",
+        "nome_file": "Allegato3_BioRaLi-Relazione_monitoraggio_Acquesuperficiali_CO.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "6d5ac5f2-5bed-4485-978a-d66b35ca9a2d",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437338",
+        "sezione_menu": "Documentazione di ottemperanza"
+      },
+      {
+        "titolo": "MONITORAGGIO SUOLO E SOTTOSUOLO IN CORSO D'OPERA - FASE CANTIERE",
+        "nome_file": "Allegato4_BioRaLi-Relazione_monitoraggio_Acquesotterranee_CO.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "73316baf-2813-48d9-8e81-876f4d49798f",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437339",
+        "sezione_menu": "Documentazione di ottemperanza"
+      },
+      {
+        "titolo": "MONITORAGGIO POLVERI (PM10 E PM2,5) IN CORSO D'OPERA - FASE CANTIERE",
+        "nome_file": "Allegato5_BioRaLi-Relazione_monitoraggio_Polveri_CO.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "14687c20-dadc-4101-bb6e-ff7fc3f626a2",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437340",
+        "sezione_menu": "Documentazione di ottemperanza"
+      },
+      {
+        "titolo": "MONITORAGGIO EMISSIONI ODORIGENE IN CORSO D'OPERA - FASE CANTIERE",
+        "nome_file": "Allegato6_BioRaLi-Relazione_monitoraggio_Odori_CO.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "9ab3fe28-c23a-4198-9ce2-caa8404d6f86",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437341",
+        "sezione_menu": "Documentazione di ottemperanza"
+      },
+      {
+        "titolo": "VERBALE DI VERIFICA PERIODICA",
+        "nome_file": "Allegato7-Certificazioni_macchinari_rumorosi_signed.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "29d4042a-005d-4ffb-bfea-0df89b895bce",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437342",
+        "sezione_menu": "Documentazione di ottemperanza"
+      },
+      {
+        "titolo": "Autorizzazione alla modifica del confine fiscale della Raffineria di Livorno e alle opere di site operation pro Bioraffineria",
+        "nome_file": "Allegato8_BioRaLi-Autorizzazioni_apertura_varchi_sud.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "dbf35825-fff7-4860-8277-89b07e545f07",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437343",
+        "sezione_menu": "Documentazione di ottemperanza"
+      },
+      {
+        "titolo": "Relazione di Verifica di Ottemperanza in risposta alle condizioni n. 1, 2, 7, 12 della Commissione PNRR-PNIEC, n. 4, 5, 6, 7, 8 di Regione Toscana e n. 1, 2 del MiC",
+        "nome_file": "RO_VO_BioRaLi_Set26_signed_signed.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "4c9d4530-d565-4ef0-8f66-7127212a9e4b",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437344",
+        "sezione_menu": "Documentazione di ottemperanza"
+      },
+      {
+        "titolo": "VALUTAZIONE DI IMPATTO ACUSTICO Legge n. 447 del 26.10.95 FASE DI CANTIERE DELLA BIORAFFINERIA",
+        "nome_file": "Rum.1_TEA25-218-Rev0-BiorafLivorno_VIAc_monitoraggio_cantiere-luglio25-confrontoVIAc_signed.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "0bb8f952-20fc-481c-b521-b4e6afbbf6cc",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437345",
+        "sezione_menu": "Documentazione di ottemperanza"
+      },
+      {
+        "titolo": "VALUTAZIONE DI IMPATTO ACUSTICO Legge n. 447 del 26.10.95 FASE DI CANTIERE DELLA BIORAFFINERIA Ottobre 2025",
+        "nome_file": "Rum.2_TEA25-325-Rev0-BiorafLivorno_VIAc_monitoraggio_cantiere-ottobre25-confrontoVIAc_signed.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "020de19d-72fd-4747-abd7-18104e47ca45",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437346",
+        "sezione_menu": "Documentazione di ottemperanza"
+      },
+      {
+        "titolo": "VALUTAZIONE DI IMPATTO ACUSTICO Legge n. 447 del 26.10.95 FASE DI CANTIERE DELLA BIORAFFINERIA Novembre 2025",
+        "nome_file": "Rum.3_TEA25-390-Rev0-BiorafLivorno_VIAc_monitoraggio_cantiere-novembre25-confrontoVIAc_signed.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "27d57093-f921-4cd9-a3c7-71e6e4ef3e95",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437347",
+        "sezione_menu": "Documentazione di ottemperanza"
+      },
+      {
+        "titolo": "VALUTAZIONE DI IMPATTO ACUSTICO Legge n. 447 del 26.10.95 FASE CANTIERE DELLA BIORAFFINERIA DI LIVORNO Aprile 2026",
+        "nome_file": "Rum.4_TEA26-217-Rev0-BiorafLivorno_VIAc_monitoraggio_cantiere-aprile26-confrontoVIAc_signed.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "cce0a83f-91f4-49b6-b2fa-7cbbc4a64ab7",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437348",
+        "sezione_menu": "Documentazione di ottemperanza"
+      },
+      {
+        "titolo": "Parere del Comune di Collesalvetti, in data 04/12/2026",
+        "nome_file": "MASE-2026-0253569.pdf",
+        "sezione": "Pareri Enti",
+        "codice_elaborato": "MASE-2026-0253569",
+        "data": "11/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1462430",
+        "sezione_menu": "Pareri Enti"
+      }
+    ],
+    "elenco_completo_prima_pagina": [
+      {
+        "titolo": "Elenco Elaborati della documentazione tecnica",
+        "nome_file": "ElencoElaborati_20260923_211753.pdf",
+        "sezione": "Elenchi Elaborati",
+        "codice_elaborato": "699372bf-b9c4-44cf-b99a-0c0cd6cd4c7f",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437349"
+      },
+      {
+        "titolo": "Rendiconto al 30/06/2026 relativo al monitoraggio sull'andamento del quantitativo di rifiuti prodotti in fase di cantiere ed il loro effettivo recupero",
+        "nome_file": "Allegato1_BioRaLi-Relazione_monitoraggio_Rifiuti_CO.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "0796c4fa-1182-4978-94f1-10c8f64e2eab",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437336"
+      },
+      {
+        "titolo": "MONITORAGGIO DEL CLIMA ACUSTICO IN CORSO D'OPERA - FASE CANTIERE",
+        "nome_file": "Allegato2_BioRaLi-Relazione_monitoraggio_Rumore_CO_signed.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "8945ada7-091f-495f-a772-0dd88e44da3f",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437337"
+      },
+      {
+        "titolo": "MONITORAGGIO ACQUE SUPERFICIALI IN CORSO D'OPERA - FASE CANTIERE",
+        "nome_file": "Allegato3_BioRaLi-Relazione_monitoraggio_Acquesuperficiali_CO.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "6d5ac5f2-5bed-4485-978a-d66b35ca9a2d",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437338"
+      },
+      {
+        "titolo": "MONITORAGGIO SUOLO E SOTTOSUOLO IN CORSO D'OPERA - FASE CANTIERE",
+        "nome_file": "Allegato4_BioRaLi-Relazione_monitoraggio_Acquesotterranee_CO.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "73316baf-2813-48d9-8e81-876f4d49798f",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437339"
+      },
+      {
+        "titolo": "MONITORAGGIO POLVERI (PM10 E PM2,5) IN CORSO D'OPERA - FASE CANTIERE",
+        "nome_file": "Allegato5_BioRaLi-Relazione_monitoraggio_Polveri_CO.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "14687c20-dadc-4101-bb6e-ff7fc3f626a2",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437340"
+      },
+      {
+        "titolo": "MONITORAGGIO EMISSIONI ODORIGENE IN CORSO D'OPERA - FASE CANTIERE",
+        "nome_file": "Allegato6_BioRaLi-Relazione_monitoraggio_Odori_CO.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "9ab3fe28-c23a-4198-9ce2-caa8404d6f86",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437341"
+      },
+      {
+        "titolo": "VERBALE DI VERIFICA PERIODICA",
+        "nome_file": "Allegato7-Certificazioni_macchinari_rumorosi_signed.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "29d4042a-005d-4ffb-bfea-0df89b895bce",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437342"
+      },
+      {
+        "titolo": "Autorizzazione alla modifica del confine fiscale della Raffineria di Livorno e alle opere di site operation pro Bioraffineria",
+        "nome_file": "Allegato8_BioRaLi-Autorizzazioni_apertura_varchi_sud.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "dbf35825-fff7-4860-8277-89b07e545f07",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437343"
+      },
+      {
+        "titolo": "Relazione di Verifica di Ottemperanza in risposta alle condizioni n. 1, 2, 7, 12 della Commissione PNRR-PNIEC, n. 4, 5, 6, 7, 8 di Regione Toscana e n. 1, 2 del MiC",
+        "nome_file": "RO_VO_BioRaLi_Set26_signed_signed.pdf",
+        "sezione": "Documentazione di ottemperanza",
+        "codice_elaborato": "4c9d4530-d565-4ef0-8f66-7127212a9e4b",
+        "data": "06/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1437344"
+      }
+    ]
+  }
+}

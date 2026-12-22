@@ -3,11 +3,12 @@
   "trovato": true,
   "info_url": "https://va.mite.gov.it/it-IT/Oggetti/Info/8235",
   "nome_progetto": "Progetto HOOP® \"IMPIANTO PILOTA PER LA PIROLISI DI PLASTICHE MISTE\"",
-  "dettagli_procedura": "Codice procedura (ID_VIP/ID_MATTM) 10029\nData presentazione istanza: 09/06/2023\nData avvio istruttoria tecnica: 24/07/2023\nStato procedura: In predisposizione provvedimento",
-  "hash_dettagli": "15dfaa278ebebb0cb68c37679b0e145e439bc3d530beaae28910ae548396c6da",
+  "dettagli_procedura": "Codice procedura (ID_VIP/ID_MATTM) 10029\nOggetto: Progetto HOOP® \"IMPIANTO PILOTA PER LA PIROLISI DI PLASTICHE MISTE\" - Prescrizione: 3\nData presentazione istanza: 09/06/2023\nData avvio istruttoria tecnica: 24/07/2023\nData comunicazione esito al proponente: 21/12/2026\nN. Prot. comunicazione esito al proponente: MASE_2026-0265642\nEsito: Parzialmente ottemperata\nResponsabile del procedimento: Maria Ciuffreda - tel. 0657225071 - 0657225070 - va-5@mase.gov.it\nStato procedura: Conclusa",
+  "hash_dettagli": "62bdc0d29a4f03cb0de9091cf0ea02b31d026c64397aaa77395a51d36249558f",
   "documentazione": {
     "sezioni_disponibili": [
-      "Documentazione di ottemperanza"
+      "Documentazione di ottemperanza",
+      "Comunicazione esito valutazione"
     ],
     "documenti_di_interesse": [
       {
@@ -18,6 +19,24 @@
         "data": "09/06/2023",
         "download_url": "https://va.mite.gov.it/File/Documento/870213",
         "sezione_menu": "Documentazione di ottemperanza"
+      },
+      {
+        "titolo": "Comunicazione VA esito valutazione",
+        "nome_file": "MASE_2026-0265642.pdf",
+        "sezione": "Comunicazione esito valutazione",
+        "codice_elaborato": "MASE-2026-0265642",
+        "data": "22/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1464321",
+        "sezione_menu": "Comunicazione esito valutazione"
+      },
+      {
+        "titolo": "Allegato alla Comunicazione VA esito valutazione - Parere CTVA del 07/12/2026",
+        "nome_file": "par_1195_ID_VIP_10029_def_PROT.pdf",
+        "sezione": "Comunicazione esito valutazione",
+        "codice_elaborato": "PRR 1195",
+        "data": "22/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1464323",
+        "sezione_menu": "Comunicazione esito valutazione"
       }
     ],
     "elenco_completo_prima_pagina": [
@@ -28,6 +47,22 @@
         "codice_elaborato": "Condizione Ambientale 3",
         "data": "09/06/2023",
         "download_url": "https://va.mite.gov.it/File/Documento/870213"
+      },
+      {
+        "titolo": "Comunicazione VA esito valutazione",
+        "nome_file": "MASE_2026-0265642.pdf",
+        "sezione": "Comunicazione esito valutazione",
+        "codice_elaborato": "MASE-2026-0265642",
+        "data": "22/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1464321"
+      },
+      {
+        "titolo": "Allegato alla Comunicazione VA esito valutazione - Parere CTVA del 07/12/2026",
+        "nome_file": "par_1195_ID_VIP_10029_def_PROT.pdf",
+        "sezione": "Comunicazione esito valutazione",
+        "codice_elaborato": "PRR 1195",
+        "data": "22/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1464323"
       }
     ]
   }
