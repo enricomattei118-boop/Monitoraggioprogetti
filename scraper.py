@@ -53,40 +53,66 @@ SEZIONI_DA_ALLEGARE = [
 DOWNLOAD_DIR = Path("downloads")
 DOWNLOAD_DIR.mkdir(exist_ok=True)
 
+# Numero massimo di tentativi per ogni operazione di rete (goto/click) che
+# puo' fallire per rallentamenti temporanei del sito, e pausa tra un tentativo
+# e l'altro. Centralizzati qui per coerenza in tutto il file.
+MAX_TENTATIVI_RETE = 3
+ATTESA_RETRY_SECONDI = 5
+
 
 def sezione_di_interesse(nome_sezione: str) -> bool:
     nome_pulito = nome_sezione.strip().lower()
     return any(nome_pulito.startswith(t) for t in SEZIONI_DA_ALLEGARE)
 
 
+async def goto_con_retry(page, url: str, id_vip: str, wait_until: str = "networkidle"):
+    """page.goto con retry automatico in caso di timeout/errore di rete, per
+    resistere a rallentamenti temporanei del sito va.mite.gov.it. Rilancia
+    l'ultima eccezione se tutti i tentativi falliscono."""
+    ultimo_errore = None
+    for tentativo in range(1, MAX_TENTATIVI_RETE + 1):
+        try:
+            await page.goto(url, wait_until=wait_until)
+            return
+        except Exception as e:
+            ultimo_errore = e
+            if tentativo < MAX_TENTATIVI_RETE:
+                print(f"[scraper] {id_vip}: apertura di {url} - tentativo {tentativo}/{MAX_TENTATIVI_RETE} "
+                      f"fallito ({type(e).__name__}: possibile rallentamento del sito), "
+                      f"riprovo tra {ATTESA_RETRY_SECONDI} secondi...")
+                await asyncio.sleep(ATTESA_RETRY_SECONDI)
+    raise ultimo_errore
+
+
 async def cerca_e_apri_progetto(page, id_vip: str) -> dict:
     """Cerca il codice procedura e sfrutta il redirect automatico alla pagina Info.
 
-    Include un retry automatico: se il sito e' momentaneamente lento (es. picco
-    di carico) e non risponde entro il timeout, riprova fino a 3 volte in totale
-    con una breve pausa tra un tentativo e l'altro, prima di dichiarare il
-    progetto non trovato. Questo evita falsi errori dovuti a rallentamenti
-    transitori del portale, distinti da un vero "codice non trovato"."""
-    MAX_TENTATIVI = 3
+    Include un retry automatico su TUTTA l'operazione (apertura pagina di
+    ricerca + compilazione campo + attesa redirect): se il sito e' momentaneamente
+    lento o irraggiungibile (es. picco di carico, rete instabile) e una qualsiasi
+    di queste fasi fallisce, riprova fino a 3 volte in totale con una breve pausa
+    tra un tentativo e l'altro, prima di dichiarare il progetto non trovato.
+    Questo evita falsi errori dovuti a rallentamenti transitori del portale,
+    distinti da un vero "codice non trovato"."""
     ultimo_errore = None
 
-    for tentativo in range(1, MAX_TENTATIVI + 1):
-        await page.goto(SEARCH_URL, wait_until="networkidle")
-        campo = page.locator("input#input-cercaIdVipera")
-        await campo.fill(id_vip)
-        await campo.press("Enter")
-
+    for tentativo in range(1, MAX_TENTATIVI_RETE + 1):
         try:
+            await page.goto(SEARCH_URL, wait_until="networkidle")
+            campo = page.locator("input#input-cercaIdVipera")
+            await campo.fill(id_vip)
+            await campo.press("Enter")
             await page.wait_for_url("**/Oggetti/Info/**", timeout=15000)
             return {"trovato": True, "info_url": page.url}
         except Exception as e:
             ultimo_errore = e
-            if tentativo < MAX_TENTATIVI:
-                print(f"[scraper] {id_vip}: tentativo {tentativo}/{MAX_TENTATIVI} fallito "
-                      f"(possibile rallentamento del sito), riprovo tra 5 secondi...")
-                await asyncio.sleep(5)
+            if tentativo < MAX_TENTATIVI_RETE:
+                print(f"[scraper] {id_vip}: tentativo {tentativo}/{MAX_TENTATIVI_RETE} fallito "
+                      f"({type(e).__name__}: possibile rallentamento del sito), "
+                      f"riprovo tra {ATTESA_RETRY_SECONDI} secondi...")
+                await asyncio.sleep(ATTESA_RETRY_SECONDI)
 
-    print(f"[scraper] {id_vip}: ricerca fallita dopo {MAX_TENTATIVI} tentativi: {ultimo_errore}")
+    print(f"[scraper] {id_vip}: ricerca fallita dopo {MAX_TENTATIVI_RETE} tentativi: {ultimo_errore}")
     return {"trovato": False, "errore": "Nessun redirect a pagina Info: codice non trovato o pagina cambiata"}
 
 
@@ -151,7 +177,7 @@ async def estrai_dettagli_procedura(page, info_url: str, id_vip: str) -> str:
     soprattutto quando la pagina ha decine di procedimenti (es. Tempa Rossa),
     caso in cui il click sul modal generico rischiava di leggere i dati
     del procedimento sbagliato o di andare in timeout."""
-    await page.goto(info_url, wait_until="networkidle")
+    await goto_con_retry(page, info_url, id_vip)
 
     indice = await trova_indice_riga_procedura(page, id_vip)
     tutte_le_righe = page.locator("tr.trProcedura, tr.datiAmministrativi")
@@ -257,21 +283,19 @@ async def vai_a_pagina_successiva(page) -> bool:
     return False
 
 
-async def estrai_documenti_sezione(page, base_doc_url: str, mappa_sezioni: dict, nome_sezione_menu: str) -> list[dict]:
-    """Torna sulla pagina Documentazione (non filtrata), clicca sullo <span> della sezione
-    voluta (come farebbe un utente reale, così il form JS/submit funziona esattamente
-    come sul sito), e raccoglie tutti i documenti risultanti, scorrendo le pagine se serve.
+async def _localizza_sezione_visibile(page, mappa_sezioni: dict, nome_sezione_menu: str):
+    """Localizza lo <span> della sezione nel menu e, se necessario, espande il
+    nodo padre collassato finche' non e' visibile. Ritorna il Locator pronto
+    per il click, o None se lo span non viene trovato affatto.
 
-    NOTA: alcune sezioni (es. le foglie sotto "Integrazioni (I)") vivono dentro un nodo
-    dell'albero collassato di default (style="display: none" sul <ul> genitore).
-    Se lo span target non è visibile, cerchiamo il suo <li class="expandable"> antenato
-    più vicino e clicchiamo la sua "hitarea" per espanderlo prima di procedere."""
-    await page.goto(base_doc_url, wait_until="networkidle")
-
+    NOTA: alcune sezioni (es. le foglie sotto "Integrazioni (I)") vivono dentro
+    un nodo dell'albero collassato di default (style="display: none" sul <ul>
+    genitore). Se lo span target non e' visibile, cerchiamo il suo
+    <li class="expandable"> antenato piu' vicino e clicchiamo la sua "hitarea"
+    per espanderlo prima di procedere."""
     span_sezione = page.locator(f"span.leaf[data-raggruppamentoid='{mappa_sezioni[nome_sezione_menu]}']")
     if await span_sezione.count() == 0:
-        print(f"[scraper] ATTENZIONE: span per sezione '{nome_sezione_menu}' non ritrovato al secondo giro")
-        return []
+        return None
 
     target = span_sezione.first
     if not await target.is_visible():
@@ -286,19 +310,56 @@ async def estrai_documenti_sezione(page, base_doc_url: str, mappa_sezioni: dict,
             print(f"[scraper] '{nome_sezione_menu}': nessun nodo espandibile trovato, forzo visibilita' via JS")
             await target.evaluate("el => { el.style.display = 'block'; let p = el.closest('ul'); while (p) { p.style.display = 'block'; p = p.parentElement ? p.parentElement.closest('ul') : null; } }")
 
-    async with page.expect_navigation():
-        await target.click()
-    await page.wait_for_load_state("networkidle")
+    return target
 
-    tutti_documenti = []
-    max_pagine = 20  # sicurezza anti-loop
-    for _ in range(max_pagine):
-        tutti_documenti.extend(await estrai_righe_tabella(page))
-        ha_pagina_dopo = await vai_a_pagina_successiva(page)
-        if not ha_pagina_dopo:
-            break
 
-    return tutti_documenti
+async def estrai_documenti_sezione(page, base_doc_url: str, mappa_sezioni: dict, nome_sezione_menu: str, id_vip: str = "?") -> list[dict]:
+    """Torna sulla pagina Documentazione (non filtrata), clicca sullo <span> della sezione
+    voluta (come farebbe un utente reale, così il form JS/submit funziona esattamente
+    come sul sito), e raccoglie tutti i documenti risultanti, scorrendo le pagine se serve.
+
+    L'intera sequenza (goto + localizzazione/espansione sezione + click + attesa
+    navigazione) e' avvolta in un retry automatico: se il sito e' lento e una
+    qualsiasi di queste fasi va in timeout (es. click che non genera la
+    navigazione attesa entro 30s), riproviamo da capo ripartendo dalla pagina
+    Documentazione, fino a 3 tentativi totali, prima di rinunciare."""
+    ultimo_errore = None
+
+    for tentativo in range(1, MAX_TENTATIVI_RETE + 1):
+        try:
+            await page.goto(base_doc_url, wait_until="networkidle")
+
+            target = await _localizza_sezione_visibile(page, mappa_sezioni, nome_sezione_menu)
+            if target is None:
+                print(f"[scraper] ATTENZIONE: span per sezione '{nome_sezione_menu}' non ritrovato al secondo giro")
+                return []
+
+            async with page.expect_navigation():
+                await target.click()
+            await page.wait_for_load_state("networkidle")
+
+            tutti_documenti = []
+            max_pagine = 20  # sicurezza anti-loop
+            for _ in range(max_pagine):
+                tutti_documenti.extend(await estrai_righe_tabella(page))
+                ha_pagina_dopo = await vai_a_pagina_successiva(page)
+                if not ha_pagina_dopo:
+                    break
+
+            return tutti_documenti
+
+        except Exception as e:
+            ultimo_errore = e
+            if tentativo < MAX_TENTATIVI_RETE:
+                print(f"[scraper] {id_vip}: sezione '{nome_sezione_menu}' - tentativo {tentativo}/{MAX_TENTATIVI_RETE} "
+                      f"fallito ({type(e).__name__}: possibile rallentamento del sito), "
+                      f"riprovo tra {ATTESA_RETRY_SECONDI} secondi...")
+                await asyncio.sleep(ATTESA_RETRY_SECONDI)
+
+    raise RuntimeError(
+        f"Estrazione della sezione '{nome_sezione_menu}' fallita dopo {MAX_TENTATIVI_RETE} "
+        f"tentativi: {ultimo_errore}"
+    )
 
 
 async def scarica_documento(page, url: str, dest_path: Path):
@@ -308,7 +369,7 @@ async def scarica_documento(page, url: str, dest_path: Path):
 
 
 async def estrai_documentazione(page, info_url: str, id_vip: str) -> dict:
-    await page.goto(info_url, wait_until="networkidle")
+    await goto_con_retry(page, info_url, id_vip)
 
     riga = await trova_riga_procedura(page, id_vip)
     if riga is not None:
@@ -333,7 +394,7 @@ async def estrai_documentazione(page, info_url: str, id_vip: str) -> dict:
     base_doc_url = BASE_URL + doc_href if doc_href.startswith("/") else doc_href
     print(f"[scraper] {id_vip}: pagina Documentazione = {base_doc_url}")
 
-    await page.goto(base_doc_url, wait_until="networkidle")
+    await goto_con_retry(page, base_doc_url, id_vip)
 
     mappa_sezioni = await estrai_mappa_sezioni(page)
     print(f"[scraper] {id_vip}: sezioni trovate nel menu = {list(mappa_sezioni.keys())}")
@@ -351,7 +412,7 @@ async def estrai_documentazione(page, info_url: str, id_vip: str) -> dict:
         if not interesse:
             continue
 
-        docs = await estrai_documenti_sezione(page, base_doc_url, mappa_sezioni, nome_sezione_menu)
+        docs = await estrai_documenti_sezione(page, base_doc_url, mappa_sezioni, nome_sezione_menu, id_vip)
         print(f"[scraper] {id_vip}: trovati {len(docs)} documenti in '{nome_sezione_menu}'")
         for doc in docs:
             doc["sezione_menu"] = nome_sezione_menu
@@ -381,7 +442,7 @@ async def analizza_progetto(browser, id_vip: str) -> dict:
         dati["info_url"] = info_url
         print(f"[scraper] {id_vip}: trovato, info_url={info_url}")
 
-        await page.goto(info_url, wait_until="networkidle")
+        await goto_con_retry(page, info_url, id_vip)
         dati["nome_progetto"] = await estrai_nome_progetto(page)
         print(f"[scraper] {id_vip}: nome progetto = {dati['nome_progetto'][:60]}...")
 
