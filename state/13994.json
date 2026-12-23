@@ -5,5 +5,273 @@
   "nome_progetto": "Bioraffineria e impianto di riciclo materie plastiche HOOP di Priolo Gargallo (SR).",
   "dettagli_procedura": "Codice istanza online VIAVIA100000101\nCodice procedura (ID_VIP/ID_MATTM) 13994\nOggetto: Bioraffineria e impianto di riciclo materie plastiche HOOP di Priolo Gargallo (SR).\nData presentazione istanza: 30/05/2025\nData richiesta perfezionamento della documentazione: 24/06/2025\nData ricezione atti di perfezionamento della documentazione: 01/10/2025\nData avvio consultazione pubblica: 06/10/2025\nTermine presentazione Osservazioni del Pubblico: 05/11/2025\nData comunicazione avvio nuova consultazione pubblica: 16/06/2026\nTermine presentazione Osservazioni del Pubblico su ripubblicazione : 01/07/2026\nData II ripubblicazione: 30/09/2026\nTermine presentazione Osservazioni del Pubblico - II ripubblicazione: 15/10/2026\nData III ripubblicazione: 17/11/2026\nTermine presentazione Osservazioni del Pubblico - III ripubblicazione: 02/12/2026\nData IV ripubblicazione: 03/12/2026\nTermine presentazione Osservazioni del Pubblico - IV ripubblicazione: 18/12/2026\nResponsabile del procedimento: Maria Ciuffreda - tel. 0657225071 - 0657225070 - va-5@mase.gov.it\nStato procedura: Istruttoria tecnica CTPNRR-PNIEC",
   "hash_dettagli": "dcefc44e83b4b8cb15a195f6cc4e061cc2f0ca97a24a34b6977d3ead5218e208",
-  "errore": "Errore durante scraping: Locator.click: Timeout 30000ms exceeded.\nCall log:\nwaiting for locator(\"span.leaf[data-raggruppamentoid='308']\").first\n  -   locator resolved to <span class=\"leaf \" data-raggruppamentoid=\"308\">Pareri/Osservazioni Enti (III)</span>\n  - attempting click action\n  -   waiting for element to be visible, enabled and stable\n  -   element is visible, enabled and stable\n  -   scrolling into view if needed\n  -   done scrolling\n  -   performing click action\n  -   click action done\n  -   waiting for scheduled navigations to finish\n"
+  "documentazione": {
+    "sezioni_disponibili": [
+      "Avviso al Pubblico",
+      "Elenchi Elaborati",
+      "Elaborati di Progetto",
+      "Documentazione generale",
+      "Relazione di incidenza",
+      "Progetto di monitoraggio ambientale",
+      "Sintesi non Tecnica",
+      "Relazione paesaggistica",
+      "Valutazione di Impatto Sanitario",
+      "Piano di utilizzo dei materiali di scavo",
+      "Pareri/Osservazioni Enti",
+      "Richiesta integrazioni della documentazione",
+      "Documentazione integrativa/Documentazione integrativa volontaria",
+      "Osservazioni del Pubblico inviate oltre i termini (I)",
+      "Pareri/Osservazioni Enti (I)",
+      "Controdeduzioni (I)",
+      "Pareri/Osservazioni Enti (II)",
+      "Pareri/Osservazioni Enti (III)",
+      "Pareri/Osservazioni Enti (IV)"
+    ],
+    "documenti_di_interesse": [
+      {
+        "titolo": "Parere del Ministero dell'Ambiente e della Sicurezza Energetica - Direzione Generale Economia Circolare e Bonifiche -Divisione V - Bonifica dei Siti di Interesse Nazionale e siti orfani in data 11/03/2026",
+        "nome_file": "MASE-2026-0053548.pdf",
+        "sezione": "Pareri/Osservazioni Enti",
+        "codice_elaborato": "MASE-2026-0053548",
+        "data": "01/04/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1376822",
+        "sezione_menu": "Pareri/Osservazioni Enti"
+      },
+      {
+        "titolo": "Parere della Regione Siciliana - Assessorato dei Beni Culturali e dell'Identità Siciliana - Dip. Beni Culturali e dell'identità siciliana in data 19/02/2026",
+        "nome_file": "MASE-2026-0037411.pdf",
+        "sezione": "Pareri/Osservazioni Enti",
+        "codice_elaborato": "MASE-2026-0037411",
+        "data": "25/02/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1368120",
+        "sezione_menu": "Pareri/Osservazioni Enti"
+      },
+      {
+        "titolo": "Parere della Regione Siciliana - Assessorato Territorio e Ambiente in data 5/02/2026",
+        "nome_file": "MASE-2026-_0024678.pdf",
+        "sezione": "Pareri/Osservazioni Enti",
+        "codice_elaborato": "MASE-2026-0024678",
+        "data": "09/02/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1360898",
+        "sezione_menu": "Pareri/Osservazioni Enti"
+      },
+      {
+        "titolo": "Parere LIPU - Ente Gestore Riserva Naturale Saline di Priolo in data 5/11/2025",
+        "nome_file": "MASE-2025-0207150.pdf",
+        "sezione": "Pareri/Osservazioni Enti",
+        "codice_elaborato": "MASE-2025-02071450",
+        "data": "05/11/2025",
+        "download_url": "https://va.mite.gov.it/File/Documento/1321578",
+        "sezione_menu": "Pareri/Osservazioni Enti"
+      },
+      {
+        "titolo": "Parere del Comune di Priolo Gargallo, in data 14/10/2025",
+        "nome_file": "MASE-2025-0189432.pdf",
+        "sezione": "Pareri/Osservazioni Enti",
+        "codice_elaborato": "MASE-2025-0189432",
+        "data": "20/10/2025",
+        "download_url": "https://va.mite.gov.it/File/Documento/1316133",
+        "sezione_menu": "Pareri/Osservazioni Enti"
+      },
+      {
+        "titolo": "Richiesta integrazioni Istituto Superiore di Sanità",
+        "nome_file": "MASE_2025-0217588.pdf",
+        "sezione": "Richiesta integrazioni della documentazione",
+        "codice_elaborato": "MASE-2025-0217588",
+        "data": "24/11/2025",
+        "download_url": "https://va.mite.gov.it/File/Documento/1326993",
+        "sezione_menu": "Richiesta integrazioni della documentazione"
+      },
+      {
+        "titolo": "Integrazioni del 23/11/2026 -Istanza di VIA: VIAVIA100000101- Integrazioni Volontarie",
+        "nome_file": "20261123prot.3002026_StabilimentoVersalisdiPriolo-TrasmissioneallegatiprogettoBioraffineriaeHOOP.pdf",
+        "sezione": "Documentazione integrativa/Documentazione integrativa volontaria",
+        "codice_elaborato": "15b38ec8-b2ef-4c91-960f-d1d752ef5076",
+        "data": "03/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1455521",
+        "sezione_menu": "Documentazione integrativa/Documentazione integrativa volontaria"
+      },
+      {
+        "titolo": "Integrazioni del 23/11/2026 -Allegato 15 - Riscontro alle prescrizioni componente acqua da P1 a P10",
+        "nome_file": "Allegato15-Riscontroalleprescrizionicomponenteacqua.rev1.pdf",
+        "sezione": "Documentazione integrativa/Documentazione integrativa volontaria",
+        "codice_elaborato": "0f50ad01-9d11-4b2a-a655-4525a719892e",
+        "data": "03/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1455522",
+        "sezione_menu": "Documentazione integrativa/Documentazione integrativa volontaria"
+      },
+      {
+        "titolo": "Integrazioni del 23/11/2026 -MAPPE DI ISOCONCENTRAZIONE (Annesso 1)",
+        "nome_file": "Allegato5_Annesso1_Mappediisoconcentrazione_signed.pdf",
+        "sezione": "Documentazione integrativa/Documentazione integrativa volontaria",
+        "codice_elaborato": "42eac47a-2ff0-4714-af3b-cc8fca18bd32",
+        "data": "03/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1455523",
+        "sezione_menu": "Documentazione integrativa/Documentazione integrativa volontaria"
+      },
+      {
+        "titolo": "Integrazioni del 23/11/2026 -STUDIO MODELLISTICO RICADUTE IN ATMOSFERA (ALLEGATO 5 alla VIS, già ALLEGATO 2 al SIA)",
+        "nome_file": "Allegato5-AggiornamentodelloStudiodiQualitadell_Aria_rev5_signed.pdf",
+        "sezione": "Documentazione integrativa/Documentazione integrativa volontaria",
+        "codice_elaborato": "ac365c43-cb4c-4c07-b051-94db24156991",
+        "data": "03/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1455524",
+        "sezione_menu": "Documentazione integrativa/Documentazione integrativa volontaria"
+      },
+      {
+        "titolo": "Integrazioni del 23/11/2026 -Valutazione di Impatto Sanitario Bioraffineria e impianto di riciclo materie plastiche HOOP® di Priolo",
+        "nome_file": "ValutazionediImpattoSanitarioBioraffineria_Hoop_rev.4-signed.pdf",
+        "sezione": "Documentazione integrativa/Documentazione integrativa volontaria",
+        "codice_elaborato": "c6831d86-9710-4403-a5d4-05a2e0ccc8cd",
+        "data": "03/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1455525",
+        "sezione_menu": "Documentazione integrativa/Documentazione integrativa volontaria"
+      },
+      {
+        "titolo": "Integrazioni del 23/11/2026 -Elenco Elaborati della documentazione tecnica",
+        "nome_file": "ElencoElaborati_20261123_202130.pdf",
+        "sezione": "Documentazione integrativa/Documentazione integrativa volontaria",
+        "codice_elaborato": "8bf80607-476d-44f1-8627-d76cc771fc6a",
+        "data": "03/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1455526",
+        "sezione_menu": "Documentazione integrativa/Documentazione integrativa volontaria"
+      },
+      {
+        "titolo": "Osservazioni dellISS - Dipartimento Ambiente e Salute, in data 21/07/2026",
+        "nome_file": "MASE-2026-0155864.pdf",
+        "sezione": "Osservazioni del Pubblico inviate oltre i termini (I)",
+        "codice_elaborato": "MASE-2026-0155864",
+        "data": "26/08/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1422330",
+        "sezione_menu": "Osservazioni del Pubblico inviate oltre i termini (I)"
+      },
+      {
+        "titolo": "Osservazioni dell'Istituto Superiore di Sanità, in data 21/07/2026",
+        "nome_file": "MASE-2026-0155864.pdf",
+        "sezione": "Pareri/Osservazioni Enti (I)",
+        "codice_elaborato": "MASE-2026-0155864",
+        "data": "29/07/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1416032",
+        "sezione_menu": "Pareri/Osservazioni Enti (I)"
+      },
+      {
+        "titolo": "Osservazioni dell'Istituto Superiore di Sanità, in data 19/10/2026",
+        "nome_file": "MASE-2026-0216653.pdf",
+        "sezione": "Pareri/Osservazioni Enti (II)",
+        "codice_elaborato": "MASE-2026-0216653",
+        "data": "20/10/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1440001",
+        "sezione_menu": "Pareri/Osservazioni Enti (II)"
+      },
+      {
+        "titolo": "Parere dell'Istituto Superiore di Sanità - Dipartimento Ambiente e Salute in data 16/11/2026",
+        "nome_file": "MASE-2026-0237395.pdf",
+        "sezione": "Pareri/Osservazioni Enti (III)",
+        "codice_elaborato": "MASE-2026-0237395",
+        "data": "17/11/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1448388",
+        "sezione_menu": "Pareri/Osservazioni Enti (III)"
+      },
+      {
+        "titolo": "Parere dell'Istituto Superiore di Sanità - Dipartimento Ambiente e salute in data 18/12/2026",
+        "nome_file": "MASE-2026-0263688.pdf",
+        "sezione": "Pareri/Osservazioni Enti (IV)",
+        "codice_elaborato": "MASE-2026-0263688.",
+        "data": "21/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1464171",
+        "sezione_menu": "Pareri/Osservazioni Enti (IV)"
+      },
+      {
+        "titolo": "Osservazioni dell'Istituto Superiore di Sanità, in data 03/12/2026",
+        "nome_file": "MASE-2026-0252576.pdf",
+        "sezione": "Pareri/Osservazioni Enti (IV)",
+        "codice_elaborato": "MASE-2026-0252576",
+        "data": "16/12/2026",
+        "download_url": "https://va.mite.gov.it/File/Documento/1463587",
+        "sezione_menu": "Pareri/Osservazioni Enti (IV)"
+      }
+    ],
+    "elenco_completo_prima_pagina": [
+      {
+        "titolo": "Avviso al pubblico del 06/10/2025",
+        "nome_file": "Avviso_al_pubblico_Priolo_rev17_09.pdf",
+        "sezione": "Avviso al Pubblico",
+        "codice_elaborato": "MASE-2025-0183425",
+        "data": "06/10/2025",
+        "download_url": "https://va.mite.gov.it/File/Documento/1310506"
+      },
+      {
+        "titolo": "Studio di impatto ambientale",
+        "nome_file": "04_Stato_Ambiente_signed.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "72aca382-7ec2-4ed7-9e98-cc131b944029",
+        "data": "06/10/2025",
+        "download_url": "https://va.mite.gov.it/File/Documento/1310472"
+      },
+      {
+        "titolo": "Analisi della compatibilità dell'opera: interazione opera - ambiente",
+        "nome_file": "05_Analisidellacompatibilitadellopera_Impatti__signed.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "2a3c091f-1fc4-4522-ba9d-6e3f07ad689a",
+        "data": "06/10/2025",
+        "download_url": "https://va.mite.gov.it/File/Documento/1310474"
+      },
+      {
+        "titolo": "Analisi di compatibilità dell'opera",
+        "nome_file": "03_Analisidellacompatibilitadellopera_Progettuale__secretato_signed.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "320f41ae-d517-49c1-92d0-0561d9ae7937",
+        "data": "06/10/2025",
+        "download_url": "https://va.mite.gov.it/File/Documento/1310478"
+      },
+      {
+        "titolo": "Studio di Impatto Ambientale",
+        "nome_file": "07_Malfunzionamenti_Gestione_Rischi_signed.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "dbf19763-a550-498d-8044-f034dcf6df8c",
+        "data": "06/10/2025",
+        "download_url": "https://va.mite.gov.it/File/Documento/1310479"
+      },
+      {
+        "titolo": "Tavole (Allegato 1)",
+        "nome_file": "All01_Tavole_signed.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "2cfba765-bf54-4a3b-859c-7e0dc62c359c",
+        "data": "06/10/2025",
+        "download_url": "https://va.mite.gov.it/File/Documento/1310483"
+      },
+      {
+        "titolo": "FOTOINSERIMENTI (Allegato 5)",
+        "nome_file": "All05_Fotoinserimenti_signed.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "1aec22f3-79dd-4172-bca6-09e7fe87ae29",
+        "data": "06/10/2025",
+        "download_url": "https://va.mite.gov.it/File/Documento/1310485"
+      },
+      {
+        "titolo": "Studio di Impatto Ambientale - Cap. 1",
+        "nome_file": "01_Introduzione_signed.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "57569942-c145-4a05-87fc-e6498ea538ab",
+        "data": "06/10/2025",
+        "download_url": "https://va.mite.gov.it/File/Documento/1310487"
+      },
+      {
+        "titolo": "Studio Modellistico Ricadute in Atmosfera",
+        "nome_file": "All02-Annesso1_signed.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "e6f1f99e-1a2a-4964-9471-28e2b45a1833",
+        "data": "06/10/2025",
+        "download_url": "https://va.mite.gov.it/File/Documento/1310489"
+      },
+      {
+        "titolo": "Studio Modellistico Ricadute in Atmosfera",
+        "nome_file": "All02_StudioModellisticoRicaduteinAtmosfera_signed.pdf",
+        "sezione": "Documentazione generale",
+        "codice_elaborato": "82472fa7-86c1-4c10-b346-3e51dcbe66f7",
+        "data": "06/10/2025",
+        "download_url": "https://va.mite.gov.it/File/Documento/1310491"
+      }
+    ]
+  }
 }
